@@ -1,6 +1,6 @@
 ---
-source: crates/basisu_c_sys/src/extra/transcoder.rs
-expression: image_data
+source: crates/basisu_c_sys/tests/transcoder.rs
+expression: image.data
 extension: bin
 snapshot_kind: binary
 ---

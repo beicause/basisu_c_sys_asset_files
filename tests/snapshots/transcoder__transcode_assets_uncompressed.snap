@@ -17,7 +17,6 @@ expression: results
         },
         TranscodedImage {
             data: [],
-            data_order: MipMajor,
             size: (
                 256,
                 256,
@@ -42,7 +41,6 @@ expression: results
         },
         TranscodedImage {
             data: [],
-            data_order: MipMajor,
             size: (
                 648,
                 876,
@@ -67,7 +65,6 @@ expression: results
         },
         TranscodedImage {
             data: [],
-            data_order: MipMajor,
             size: (
                 648,
                 876,
@@ -92,7 +89,6 @@ expression: results
         },
         TranscodedImage {
             data: [],
-            data_order: MipMajor,
             size: (
                 768,
                 512,
@@ -117,7 +113,6 @@ expression: results
         },
         TranscodedImage {
             data: [],
-            data_order: MipMajor,
             size: (
                 2048,
                 2048,
@@ -142,7 +137,6 @@ expression: results
         },
         TranscodedImage {
             data: [],
-            data_order: MipMajor,
             size: (
                 1120,
                 1104,
@@ -167,7 +161,6 @@ expression: results
         },
         TranscodedImage {
             data: [],
-            data_order: MipMajor,
             size: (
                 1848,
                 888,
